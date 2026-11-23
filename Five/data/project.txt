@@ -1,0 +1,10 @@
+Project Name : Smart Library System
+
+Project Duration : July 2026 to November 2026
+
+Programming Language : Python
+
+Databbase : SQLLite
+
+Team Member : Ranjan , Jyoti , Pradhan
+

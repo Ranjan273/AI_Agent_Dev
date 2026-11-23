@@ -1,0 +1,11 @@
+ANN vs RNN
+
+ANN (Artificial Neural Network) and RNN (Recurrent Neural Network) differ mainly in how information flows through the network.
+
+An ANN, often called a feedforward network, passes data in one direction: from input layer through hidden layers to the output. Each input is processed independently, with no memory of previous inputs. It works well for fixed-size data such as tabular records, images treated as a single vector, or classification tasks where every example stands alone.
+
+An RNN has connections that loop back, so the hidden state from one time step feeds into the next. This gives it a form of memory, letting it process sequences of variable length, such as text, speech, time series, or sensor readings, where the order and context of inputs matter. The same weights are reused at every time step, which keeps the parameter count small regardless of sequence length.
+
+The trade-offs follow from this structure. RNNs are harder to train because of the vanishing and exploding gradient problems described earlier, since gradients must flow back through every time step. They are also slower, because each step depends on the previous one and cannot be easily parallelized. ANNs are simpler to train and parallelize well on modern hardware.
+
+In practice, RNNs (especially LSTM and GRU variants) were the standard for sequence tasks for years. Transformers have largely replaced them in many areas like language modeling and translation, because attention lets the model relate any two positions directly and train in parallel.
