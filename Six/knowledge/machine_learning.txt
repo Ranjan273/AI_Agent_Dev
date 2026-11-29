@@ -1,0 +1,15 @@
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data instead of being explicitly programmed with rules. You give the system examples, and it adjusts its internal parameters to make better predictions or decisions over time.
+
+The basic workflow is straightforward. You collect data, choose a model, train it so it minimizes some measure of error, then evaluate it on data it has never seen. The goal is generalization: a model that memorizes its training examples is no use if it fails on new ones.
+
+Machine learning generally falls into three categories:
+
+Supervised learning, where training examples come with correct labels. Spam detection and house price prediction are typical examples.
+Unsupervised learning, where the data has no labels and the model looks for structure, such as grouping customers into segments.
+Reinforcement learning, where an agent learns by trying actions and receiving rewards or penalties, as in game-playing systems.
+
+Common algorithms include linear and logistic regression, decision trees, random forests, support vector machines, and k-means clustering. Neural networks, which you have already come across through our earlier discussion of ANNs and RNNs, are a more flexible family that powers image recognition, speech systems, and large language models.
+
+Machine learning is used in recommendation engines, fraud detection, medical imaging, search ranking, and self-driving systems, among many others.
+
+For a Python-based start, scikit-learn is a good library for classical methods, and it is a practical way to see the full workflow on a small dataset. If you tell me your experience level, I can suggest a first project, perhaps one that connects to the test automation work you do.
