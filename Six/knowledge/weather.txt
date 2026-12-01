@@ -1,0 +1,9 @@
+Weather is the short-term state of the atmosphere at a given place and time: temperature, humidity, air pressure, wind, cloud cover, and precipitation. Climate is the long-term average of those conditions over decades.
+
+Weather is driven mainly by the sun. It heats the Earth unevenly, with the equator receiving more energy than the poles. That difference creates pressure gradients, and air moves from high to low pressure, which produces wind. Water evaporates from oceans and land, rises, cools, and condenses into clouds, and eventually falls as rain or snow. Earth's rotation and the shape of landforms also shape wind and rainfall patterns.
+
+Meteorologists forecast weather using satellites, radar, weather balloons, ground stations, and computer models that simulate the atmosphere. Forecasts are quite reliable for a few days and become less certain beyond about a week, because small errors in the starting data grow over time. This is why the "butterfly effect" is often mentioned in discussions of weather.
+
+Weather events range from ordinary showers and breezes to severe phenomena such as thunderstorms, cyclones, heatwaves, and floods. Monsoons, which bring seasonal rain to India, are a large-scale example of how wind patterns and temperature differences interact.
+
+If you want to know the current weather somewhere specific, such as Hyderabad, just let me know and I can check it for you.

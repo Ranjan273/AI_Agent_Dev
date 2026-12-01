@@ -1,0 +1,26 @@
+Python is a high-level, general-purpose programming language created by Guido van Rossum and first released in 1991. It's known for clean, readable syntax that looks close to plain English, which makes it one of the most popular languages for beginners and professionals alike.
+
+Python is used across many fields:
+
+Web development, with frameworks like Django and Flask
+Data science and analytics, with libraries like pandas and NumPy
+Machine learning and AI, with TensorFlow, PyTorch, and scikit-learn
+Automation and scripting, such as file handling, system tasks, and web scraping
+Testing and QA, with tools like pytest and Selenium, which is relevant to test automation work
+
+A simple example shows its readability:
+
+python
+name = "World"
+print(f"Hello, {name}!")
+
+Some of its main strengths are:
+
+Easy to learn, with a gentle learning curve
+A huge ecosystem of libraries for almost any task
+Cross-platform, running on Windows, macOS, and Linux
+Strong community support and abundant learning resources
+
+Python is interpreted, so you write code and run it directly without a separate compile step, though it does compile to bytecode internally. It is dynamically typed, meaning you don't declare variable types explicitly.
+
+If you're just starting, the official tutorial at python.org is a good place to begin. If you're already working with it, tell me what you'd like to explore, such as a specific library or a project idea.
